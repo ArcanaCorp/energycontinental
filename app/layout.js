@@ -10,6 +10,10 @@ export const metadata = {
   },
   description:
     "Soluciones de ingeniería eléctrica, mantenimiento de equipos, proyectos en baja y media tensión y consultoría HSEQ en Perú.",
+  icons: {
+    icon: "/logotipo.svg",
+    shortcut: "/logotipo.svg",
+  },
   openGraph: {
     type: "website",
     locale: "es_PE",

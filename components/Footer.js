@@ -5,9 +5,14 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-main">
         <div className="footer-brand">
-          <Link href="/" className="brand brand-light">
-            <span className="brand-mark">EC</span>
-            <span className="brand-copy"><strong>ENERGY</strong><small>CONTINENTAL S.A.C.</small></span>
+          <Link href="/" className="footer-logo-panel" aria-label="Energy Continental, inicio">
+            <img
+              src="/logo.png"
+              alt="Energy Continental S.A.C."
+              width="1024"
+              height="281"
+              loading="lazy"
+            />
           </Link>
           <p>Soluciones de ingeniería eléctrica para operaciones más seguras, eficientes y confiables.</p>
         </div>

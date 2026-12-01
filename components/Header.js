@@ -24,8 +24,14 @@ export default function Header() {
       </div>
       <div className="container nav-wrap">
         <Link href="/" className="brand" aria-label="Energy Continental, inicio" onClick={() => setOpen(false)}>
-          <span className="brand-mark">EC</span>
-          <span className="brand-copy"><strong>ENERGY</strong><small>CONTINENTAL S.A.C.</small></span>
+          <img
+            className="brand-logo"
+            src="/logo.png"
+            alt="Energy Continental S.A.C."
+            width="1024"
+            height="281"
+            fetchPriority="high"
+          />
         </Link>
         <button className="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span /><span /><span />
